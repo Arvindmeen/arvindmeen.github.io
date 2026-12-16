@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arvind Meena – Full-stack developer</title>
+  <meta name="description" content="Arvind Meena, full-stack developer: React, TypeScript, Supabase and serverless web apps.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#">AM</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Full-stack developer · India</p>
+      <h1>Hi, I'm Arvind Meena.</h1>
+      <p class="lead">I build web apps that people use every day: fast screens in React and TypeScript, and a safe backend on Supabase and serverless functions.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="https://github.com/Arvindmeen">GitHub</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Email outreach platform</h3>
+          <span class="tag">Client project · 2026</span>
+        </div>
+        <p>A web app that sends personal sales emails for several companies from one website. Each company has its own leads, products, email templates, team and sending domain, and nobody sees a company they were not added to.</p>
+        <ul class="points">
+          <li><strong>Campaigns that send safely:</strong> a queue runs every minute with daily limits, sending hours, random gaps between emails and A/B template variants.</li>
+          <li><strong>Never email the wrong person:</strong> block lists per campaign, a suppression list, one-click unsubscribe, and automatic pause when too many emails bounce.</li>
+          <li><strong>Results live:</strong> a dashboard with delivered, bounced, opened, clicked and replied rates, and the full history of every lead.</li>
+          <li><strong>Secure by design:</strong> row-level security on every table, keys kept in an encrypted vault, signed links and webhooks, strict browser security headers.</li>
+          <li><strong>Tested:</strong> 146 automated tests, type checks and linting for the app and its server functions; works on phones down to 320 px.</li>
+        </ul>
+        <div class="stack">
+          <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Supabase</span><span>PostgreSQL</span><span>Deno edge functions</span><span>Resend</span><span>Vercel</span><span>Vitest</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="skill">
+          <h3>Frontend</h3>
+          <p>React, TypeScript, Vite, responsive layouts for phone and desktop, English and German interfaces.</p>
+        </div>
+        <div class="skill">
+          <h3>Backend</h3>
+          <p>Supabase: PostgreSQL, row-level security, database functions, scheduled jobs and Deno edge functions.</p>
+        </div>
+        <div class="skill">
+          <h3>Email</h3>
+          <p>Sending through Resend, domain setup (SPF, DKIM, MX), webhooks for delivery events, reply tracking.</p>
+        </div>
+        <div class="skill">
+          <h3>Quality</h3>
+          <p>Automated tests with Vitest, type checks, linting, security reviews and deployment on Vercel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Want to build something together? Find me on GitHub.</p>
+      <a class="btn primary" href="https://github.com/Arvindmeen">github.com/Arvindmeen</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Arvind Meena</footer>
+</body>
+</html>
